@@ -4,8 +4,8 @@ Proyek portofolio data analytics sederhana menggunakan Open Data BMKG (Badan Met
 
 ## Insight Utama (Berdasarkan 15 gempa terakhir)
 - **Gempa Terbesar:** Terjadi dengan magnitudo **5.6 SR** di wilayah **230 km Tenggara SUMBAWABARAT-NTB** pada 26 Nov 2026 pukul 16:08:39 WIB.
-- **Rata-rata Kekuatan:** Sekitar **5.33 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
-- **Rata-rata Kedalaman:** **79.00 km**. 
+- **Rata-rata Kekuatan:** Sekitar **5.31 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
+- **Rata-rata Kedalaman:** **85.73 km**. 
 
 ## Visualisasi Data
 
