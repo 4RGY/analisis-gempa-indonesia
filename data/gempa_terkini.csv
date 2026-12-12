@@ -1,4 +1,5 @@
 Tanggal,Jam,DateTime,Lintang,Bujur,Magnitude,Kedalaman,Wilayah,Potensi
+11 Des 2026,23:24:55 WIB,2026-12-11T16:24:55+00:00,4.36 LU,125.86 BT,5.3,43 km,92 km TimurLaut TAHUNA-KEP.SANGIHE-SULUT,Tidak berpotensi tsunami
 10 Des 2026,01:01:21 WIB,2026-12-09T18:01:21+00:00,8.89 LS,111.44 BT,5.3,10 km,87 km Tenggara PACITAN-JATIM,Tidak berpotensi tsunami
 09 Des 2026,18:07:17 WIB,2026-12-09T11:07:17+00:00,3.80 LU,123.06 BT,5.3,534 km,270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT,Tidak berpotensi tsunami
 09 Des 2026,16:54:58 WIB,2026-12-09T09:54:58+00:00,6.09 LS,131.56 BT,5.2,111 km,138 km BaratDaya MALUKUTENGGARA,Tidak berpotensi tsunami
@@ -13,4 +14,3 @@ Tanggal,Jam,DateTime,Lintang,Bujur,Magnitude,Kedalaman,Wilayah,Potensi
 29 Nov 2026,08:30:49 WIB,2026-11-29T01:30:49+00:00,3.00 LU,126.76 BT,5.2,10 km,111 km Tenggara MELONGUANE-SULUT,Tidak berpotensi tsunami
 29 Nov 2026,04:03:26 WIB,2026-11-28T21:03:26+00:00,2.98 LU,126.81 BT,5.1,10 km,114 km Tenggara MELONGUANE-SULUT,Tidak berpotensi tsunami
 26 Nov 2026,16:08:39 WIB,2026-11-26T09:08:39+00:00,10.79 LS,117.26 BT,5.6,10 km,230 km Tenggara SUMBAWABARAT-NTB,Tidak berpotensi tsunami
-25 Nov 2026,19:08:11 WIB,2026-11-25T12:08:11+00:00,0.43 LS,123.08 BT,5.5,56 km,56 km TimurLaut PULAUPUAH-SULTENG,Tidak berpotensi tsunami
