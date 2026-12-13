@@ -3,9 +3,9 @@
 Proyek portofolio data analytics sederhana menggunakan Open Data BMKG (Badan Meteorologi, Klimatologi, dan Geofisika). Script ini secara otomatis mengambil data XML terbaru, mengubahnya menjadi format tabular (CSV), lalu melakukan analisis deskriptif.
 
 ## Insight Utama (Berdasarkan 15 gempa terakhir)
-- **Gempa Terbesar:** Terjadi dengan magnitudo **5.6 SR** di wilayah **230 km Tenggara SUMBAWABARAT-NTB** pada 26 Nov 2026 pukul 16:08:39 WIB.
-- **Rata-rata Kekuatan:** Sekitar **5.29 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
-- **Rata-rata Kedalaman:** **111.07 km**. 
+- **Gempa Terbesar:** Terjadi dengan magnitudo **5.5 SR** di wilayah **169 km BaratLaut PULAUKARATUNG-SULUT** pada 12 Des 2026 pukul 16:27:48 WIB.
+- **Rata-rata Kekuatan:** Sekitar **5.31 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
+- **Rata-rata Kedalaman:** **122.27 km**. 
 
 ## Visualisasi Data
 
