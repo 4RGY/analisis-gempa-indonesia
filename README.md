@@ -4,8 +4,8 @@ Proyek portofolio data analytics sederhana menggunakan Open Data BMKG (Badan Met
 
 ## Insight Utama (Berdasarkan 15 gempa terakhir)
 - **Gempa Terbesar:** Terjadi dengan magnitudo **6.8 SR** di wilayah **102 km BaratLaut SABURAIJUA-NTT** pada 18 Des 2026 pukul 14:06:49 WIB.
-- **Rata-rata Kekuatan:** Sekitar **5.46 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
-- **Rata-rata Kedalaman:** **124.20 km**. 
+- **Rata-rata Kekuatan:** Sekitar **5.51 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
+- **Rata-rata Kedalaman:** **85.20 km**. 
 
 ## Visualisasi Data
 
