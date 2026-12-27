@@ -1,4 +1,7 @@
 Tanggal,Jam,DateTime,Lintang,Bujur,Magnitude,Kedalaman,Wilayah,Potensi
+27 Des 2026,11:03:09 WIB,2026-12-27T04:03:09+00:00,3.12 LS,127.17 BT,5.2,10 km,17 km TimurLaut BURU-MALUKU,Tidak berpotensi tsunami
+27 Des 2026,09:30:33 WIB,2026-12-27T02:30:33+00:00,5.17 LU,126.48 BT,5.4,10 km,80 km BaratLaut PULAUKARATUNG-SULUT,Tidak berpotensi tsunami
+27 Des 2026,04:08:33 WIB,2026-12-26T21:08:33+00:00,7.19 LS,123.47 BT,5.6,679 km,136 km TimurLaut LARANTUKA-NTT,Tidak berpotensi tsunami
 26 Des 2026,04:52:21 WIB,2026-12-25T21:52:21+00:00,0.97 LU,119.82 BT,5.9,10 km,104 km BaratLaut TOLI-TOLI-SULTENG,Tidak berpotensi tsunami
 24 Des 2026,21:37:10 WIB,2026-12-24T14:37:10+00:00,5.62 LU,126.52 BT,5.6,53 km,114 km BaratLaut PULAUKARATUNG-SULUT,Tidak berpotensi tsunami
 24 Des 2026,21:22:38 WIB,2026-12-24T14:22:38+00:00,2.28 LS,98.71 BT,5.4,10 km,99 km BaratDaya KEP-MENTAWAI-SUMBAR,Tidak berpotensi tsunami
@@ -11,6 +14,3 @@ Tanggal,Jam,DateTime,Lintang,Bujur,Magnitude,Kedalaman,Wilayah,Potensi
 10 Des 2026,01:01:21 WIB,2026-12-09T18:01:21+00:00,8.89 LS,111.44 BT,5.3,10 km,87 km Tenggara PACITAN-JATIM,Tidak berpotensi tsunami
 09 Des 2026,18:07:17 WIB,2026-12-09T11:07:17+00:00,3.80 LU,123.06 BT,5.3,534 km,270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT,Tidak berpotensi tsunami
 09 Des 2026,16:54:58 WIB,2026-12-09T09:54:58+00:00,6.09 LS,131.56 BT,5.2,111 km,138 km BaratDaya MALUKUTENGGARA,Tidak berpotensi tsunami
-08 Des 2026,12:56:01 WIB,2026-12-08T05:56:01+00:00,7.62 LS,128.15 BT,5.4,150 km,71 km TimurLaut MALUKUBRTDAYA,Tidak berpotensi tsunami
-08 Des 2026,08:03:46 WIB,2026-12-08T01:03:46+00:00,8.26 LS,116.69 BT,5.3,10 km,31 km BaratLaut PULAUPANJANG-NTB,Tidak berpotensi tsunami
-07 Des 2026,00:33:58 WIB,2026-12-06T17:33:58+00:00,10.36 LS,122.57 BT,5.3,28 km,74 km BaratLaut ROTENDAO-NTT,Tidak berpotensi tsunami
