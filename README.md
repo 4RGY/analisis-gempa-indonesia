@@ -4,8 +4,8 @@ Proyek portofolio data analytics sederhana menggunakan Open Data BMKG (Badan Met
 
 ## Insight Utama (Berdasarkan 15 gempa terakhir)
 - **Gempa Terbesar:** Terjadi dengan magnitudo **6.8 SR** di wilayah **178 km Tenggara TRENGGALEK-JATIM** pada 31 Des 2026 pukul 09:16:57 WIB.
-- **Rata-rata Kekuatan:** Sekitar **5.63 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
-- **Rata-rata Kedalaman:** **112.53 km**. 
+- **Rata-rata Kekuatan:** Sekitar **5.64 SR**. Mayoritas gempa terkini berada di rentang menengah yang terpantau oleh sistem peringatan dini.
+- **Rata-rata Kedalaman:** **77.60 km**. 
 
 ## Visualisasi Data
 
